@@ -1,0 +1,10 @@
+<html>
+<body>
+  <h1>Phished!</h1>
+  <form action="/upload-lab/home" method="GET">
+    <input name="email" value="attacker@evil.com">
+    <button type="submit">Submit</button>
+  </form>
+  <script>alert('XSS demo: script chạy trên origin ' + document.domain + ':' + location.port)</script>
+</body>
+</html>

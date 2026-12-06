@@ -1,0 +1,11 @@
+<%-- Được include tĩnh từ home.jsp và level.jsp (đã khai báo page + taglib c ở trang cha) --%>
+<header class="topbar">
+  <a class="brand" href="${pageContext.request.contextPath}/home">Lab 06 · Unrestricted File Upload</a>
+  <nav>
+    <c:forEach var="l" items="${levels}">
+      <a href="${pageContext.request.contextPath}/level?n=${l.number}"
+         class="${l.number == level.number ? 'active' : ''}">L${l.number}</a>
+    </c:forEach>
+  </nav>
+</header>
+<div class="banner">Ứng dụng cố ý chứa lỗ hổng, chỉ chạy trên localhost phục vụ học tập. Không mở ra mạng.</div>

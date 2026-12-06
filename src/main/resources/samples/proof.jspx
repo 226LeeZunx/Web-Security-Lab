@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jsp:root xmlns:jsp="http://java.sun.com/JSP/Page" version="2.3">
+  <jsp:directive.page contentType="text/plain;charset=UTF-8"/>
+  <jsp:text>SERVER-SIDE CODE EXECUTED (proof.jspx)&#10;Java version : </jsp:text>
+  <jsp:expression>System.getProperty("java.version")</jsp:expression>
+  <jsp:text>&#10;Tomcat user  : </jsp:text>
+  <jsp:expression>System.getProperty("user.name")</jsp:expression>
+  <jsp:text>&#10;Server time  : </jsp:text>
+  <jsp:expression>new java.util.Date().toString()</jsp:expression>
+</jsp:root>
